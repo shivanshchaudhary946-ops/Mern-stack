@@ -1,0 +1,15 @@
+#box{
+    
+    align-content: center;
+    height: 400px;
+    width: 250px;
+    border: 2px black solid;
+}
+
+#circle{
+    height: 70px;
+    width: 70px;
+    border: 2px black solid;
+    border-radius: 50px;
+    margin: 40px 0px 0px 80px;
+}
